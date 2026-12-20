@@ -1,6 +1,6 @@
-  (function () {
+ (function () {
         var NUM =
-          "520000000000"; /* Reemplazar por el número real, con código de país */
+          "520000000000"; /* Reemplazar por el número real con código de país */
         var wa = document.getElementById("wa");
         function upd() {
           var v = document.querySelector('input[name="ev"]:checked').value;
@@ -16,9 +16,9 @@
           i.addEventListener("change", upd);
         });
         upd();
-        var tr = document.getElementById("track");
+        var r = document.getElementById("rail");
         function mv(d) {
-          tr.scrollBy({ left: d * tr.clientWidth * 0.8, behavior: "smooth" });
+          r.scrollBy({ left: d * r.clientWidth * 0.8, behavior: "smooth" });
         }
         document.getElementById("prev").onclick = function () {
           mv(-1);

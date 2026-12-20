@@ -6,168 +6,132 @@
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
-    <title>Estudio Lumen · Fotografía y video de eventos</title>
+    <title>Aura Etérea Films · Fotografía y video de eventos</title>
     <meta
       name="claude:search"
-      content="Página web de un fotógrafo de eventos: bodas, bautizos, graduaciones, sesiones personales y video. Muestra los servicios, cómo se trabaja, paquetes con precios de ejemplo y un botón de contacto por WhatsApp. Estilo editorial elegante, en blanco, negro y grises."
+      content="Página de Aura Etérea Films, estudio de fotografía y video para bodas, bautizos, graduaciones, XV años y sesiones personales. Estilo editorial y elegante en crema, dorado y taupe, con portafolio, carrusel, galería, videos, servicios, paquetes y contacto por WhatsApp. Lema: Hacemos eterno lo fugaz."
     />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@400;500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Quicksand:wght@400;500;700&display=swap"
     />
-
-    <link rel="stylesheet" href="./css/style.css">
-
+<link rel="stylesheet" href="./css/style.css">
   </head>
   <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="iso" viewBox="0 0 120 100">
+        <g fill="none" stroke="currentColor" stroke-linecap="round">
+          <path d="M20 50A38 38 0 1 1 101 42" stroke-width="2" />
+          <path
+            d="M13 88C20 64 44 52 66 48C86 44 100 36 108 26"
+            stroke-width="3.4"
+          />
+          <path
+            d="M108 26C103 50 88 62 68 66C54 68 42 70 30 76"
+            stroke-width="2.2"
+          />
+        </g>
+      </symbol>
+    </svg>
+
     <nav>
       <div class="wrap">
-        <a class="logo" href="#inicio">Estudio Lumen</a>
+        <a class="brand" href="#inicio" aria-label="Aura Etérea Films, inicio"
+          ><svg class="ico"><use href="#iso" /></svg
+          ><span class="wm">Aura Etérea<small>FILMS</small></span></a
+        >
         <ul>
+          <li><a href="#fotos">Fotografía</a></li>
+          <li><a href="#videos">Video</a></li>
           <li><a href="#servicios">Servicios</a></li>
-          <li><a href="#portafolio">Portafolio</a></li>
-          <li><a href="#proceso">Cómo trabajamos</a></li>
           <li><a href="#paquetes">Paquetes</a></li>
-          <li><a href="#contacto">Contacto</a></li>
         </ul>
-        <a class="btn" href="#contacto">Reservar fecha</a>
+        <a class="btn" href="#contacto">Reservar</a>
       </div>
     </nav>
 
     <header class="hero" id="inicio">
       <div class="wrap">
         <div>
-          <h1>Tus momentos más importantes, <i>guardados con luz.</i></h1>
+          <span class="k">Fotografía y video de eventos</span>
+          <h1>Hacemos eterno <em>lo fugaz.</em></h1>
           <p>
-            Fotografía y video para bodas, bautizos, graduaciones y sesiones
-            personales. Imágenes naturales, entrega puntual y un trato cercano
-            de principio a fin.
+            Bodas, bautizos, graduaciones y sesiones personales contadas con
+            elegancia, ligereza y emoción real. Historias visuales que perduran
+            en el tiempo.
           </p>
           <div class="cta">
             <a class="btn" href="#contacto">Cotizar mi evento</a
-            ><a class="btn ghost" href="#servicios">Ver servicios</a>
+            ><a class="btn ghost" href="#fotos">Ver portafolio</a>
           </div>
         </div>
         <div
-          class="sheet"
+          class="hf"
           role="img"
-          aria-label="Muestra de sesiones: boda, bautizo, graduación, retrato, familia y video"
+          aria-label="Muestra de fotografías de boda, bautizo y retrato"
         >
-          <div class="frame f1">Boda</div>
-          <div class="frame f2">Bautizo</div>
-          <div class="frame f3">Graduación</div>
-          <div class="frame f4">Retrato</div>
-          <div class="frame f5">Familia</div>
-          <div class="frame f6">Video</div>
+          <div class="ph p1">Boda</div>
+          <div class="ph p3">Retrato</div>
+          <div class="ph p4">Bautizo</div>
         </div>
       </div>
     </header>
 
-    <section id="servicios">
+    <div class="tick">
+      <p>
+        <span>Bodas</span><span>Bautizos</span><span>Graduaciones</span
+        ><span>XV años</span><span>Sesiones</span><span>Video</span>
+      </p>
+    </div>
+
+    <section class="phil">
       <div class="wrap">
-        <div class="head">
-          <h2>Qué puedo cubrir para ti</h2>
-          <p>
-            Elige el tipo de evento y te digo exactamente qué incluye. Si el
-            tuyo no está aquí, también lo hacemos.
-          </p>
-        </div>
-        <div class="services">
-          <article class="svc" style="--c: #c98f86">
-            <h3>Bodas</h3>
-            <p>
-              Desde los preparativos hasta el baile final. Ceremonia, retratos
-              de la pareja y momentos con tus invitados.
-            </p>
-            <small>Cobertura de 6 a 10 horas</small>
-          </article>
-          <article class="svc" style="--c: #b08a2e">
-            <h3>Bautizos</h3>
-            <p>
-              La ceremonia en la iglesia y la convivencia después, con retratos
-              del bebé y de la familia.
-            </p>
-            <small>Cobertura de 3 a 4 horas</small>
-          </article>
-          <article class="svc" style="--c: #1f6b66">
-            <h3>Graduaciones</h3>
-            <p>
-              Sesión en la escuela o en exteriores, con toga y birrete, y fotos
-              con familia y amigos.
-            </p>
-            <small>Sesión de 1 a 2 horas</small>
-          </article>
-          <article class="svc" style="--c: #7a5c94">
-            <h3>Sesiones personales</h3>
-            <p>
-              Retratos para redes, trabajo, embarazo, cumpleaños o simplemente
-              para ti. Tú eliges el lugar.
-            </p>
-            <small>Sesión de 1 hora</small>
-          </article>
-          <article class="svc" style="--c: #d69a62">
-            <h3>Video de eventos</h3>
-            <p>
-              Un video corto con los mejores momentos, listo para compartir en
-              WhatsApp y redes.
-            </p>
-            <small>Resumen de 2 a 5 minutos</small>
-          </article>
-          <article class="svc" style="--c: #35618f">
-            <h3>Otros eventos</h3>
-            <p>
-              XV años, aniversarios, baby showers, eventos de empresa. Cuéntame
-              qué celebras.
-            </p>
-            <small>Cotización a tu medida</small>
-          </article>
-        </div>
+        <span class="k">Nuestra filosofía</span>
+        <h2>
+          Cuidamos la emoción auténtica, la composición y una estética que no
+          pasa de moda.
+        </h2>
+        <p>
+          Queremos que te veas tal como eres, de la manera más bella. Cada
+          evento es único, y nuestra labor es convertirlo en un recuerdo que
+          puedas volver a vivir.
+        </p>
       </div>
     </section>
 
-    <section id="portafolio">
+    <section id="fotos" style="padding-top: 0">
       <div class="wrap">
-        <div class="head">
-          <h2>Mi trabajo</h2>
+        <div class="sh">
+          <div>
+            <span class="k">Portafolio de fotografía</span>
+            <h2>Momentos <em>reales</em></h2>
+          </div>
           <p>
-            Una muestra de bodas, bautizos, graduaciones y sesiones reales.
-            Desliza para ver más o filtra por tipo de evento.
+            Una muestra de nuestras sesiones. Desliza para ver más o filtra la
+            galería por tipo de evento.
           </p>
         </div>
-        <div class="car" aria-label="Trabajos destacados">
-          <div class="track" id="track">
-            <div class="slide f1">
-              <div><b>Ana y Luis</b><span>Boda en jardín</span></div>
-            </div>
-            <div class="slide f3">
-              <div>
-                <b>Bautizo de Mateo</b
-                ><span>Ceremonia y convivencia familiar</span>
-              </div>
-            </div>
-            <div class="slide f2">
-              <div>
-                <b>Generación 2026</b><span>Graduación en exteriores</span>
-              </div>
-            </div>
-            <div class="slide f4">
-              <div>
-                <b>Sesión de Valeria</b><span>Retratos al atardecer</span>
-              </div>
-            </div>
-            <div class="slide f6">
-              <div><b>XV años de Camila</b><span>Fiesta y baile</span></div>
-            </div>
-          </div>
-          <div class="arrows">
-            <button type="button" id="prev" aria-label="Anterior">
-              &#8592;</button
-            ><button type="button" id="next" aria-label="Siguiente">
-              &#8594;
-            </button>
-          </div>
+        <div class="rail" id="rail" aria-label="Trabajos destacados">
+          <div class="ph p1">Ana y Luis · Boda</div>
+          <div class="ph p5">Mateo · Bautizo</div>
+          <div class="ph p3">Generación 2026</div>
+          <div class="ph p4">Valeria · Retrato</div>
+          <div class="ph p2">Camila · XV años</div>
+          <div class="ph p6">Familia Ruiz</div>
         </div>
-        <div class="tabs" id="tabs" role="group" aria-label="Filtrar galería">
+        <div class="arrows">
+          <button type="button" id="prev" aria-label="Anterior">&#8592;</button
+          ><button type="button" id="next" aria-label="Siguiente">
+            &#8594;
+          </button>
+        </div>
+        <div
+          class="tabs"
+          id="tabs"
+          role="group"
+          aria-label="Filtrar galería"
+          style="margin-top: 3.5rem"
+        >
           <button type="button" data-f="all" aria-pressed="true">Todo</button
           ><button type="button" data-f="boda" aria-pressed="false">
             Bodas</button
@@ -180,45 +144,48 @@
           </button>
         </div>
         <div class="grid" id="grid">
-          <div class="g f1 tall" data-c="boda">Boda · Ana y Luis</div>
-          <div class="g f2" data-c="bautizo">Bautizo</div>
-          <div class="g f3 wide" data-c="graduacion">Graduación</div>
-          <div class="g f4" data-c="sesion">Retrato</div>
-          <div class="g f5" data-c="boda">Boda · detalles</div>
-          <div class="g f6 tall" data-c="sesion">Sesión en exterior</div>
-          <div class="g f2 wide" data-c="boda">Boda · baile</div>
-          <div class="g f3" data-c="bautizo">Bautizo · familia</div>
-          <div class="g f4" data-c="graduacion">Graduación · toga</div>
+          <div class="g p1 tall" data-c="boda">Boda · Ana y Luis</div>
+          <div class="g p5" data-c="bautizo">Bautizo</div>
+          <div class="g p3 wide" data-c="graduacion">Graduación</div>
+          <div class="g p4" data-c="sesion">Retrato</div>
+          <div class="g p2" data-c="boda">Boda · detalles</div>
+          <div class="g p6 tall" data-c="sesion">Sesión en exterior</div>
+          <div class="g p3 wide" data-c="boda">Boda · baile</div>
+          <div class="g p4" data-c="bautizo">Bautizo · familia</div>
+          <div class="g p1" data-c="graduacion">Toga y birrete</div>
         </div>
       </div>
     </section>
 
     <section class="reel" id="videos">
       <div class="wrap">
-        <div class="head">
-          <h2>Mira cómo se vive un evento</h2>
+        <div class="sh">
+          <div>
+            <span class="k">Cine y video</span>
+            <h2>Mira cómo se <em>vive</em></h2>
+          </div>
           <p>
-            Videos cortos de bodas, bautizos y sesiones, tal como los recibe el
-            cliente.
+            Videos cortos de nuestros eventos, listos para compartir en WhatsApp
+            y redes.
           </p>
         </div>
         <div class="vids">
           <div>
-            <div class="vid f1" role="img" aria-label="Video de boda">
+            <div class="vid p1" role="img" aria-label="Video de boda">
               <i>&#9654;</i>
             </div>
             <div class="vt">Boda de Ana y Luis</div>
             <div class="vs">Resumen de 3 minutos</div>
           </div>
           <div>
-            <div class="vid f3" role="img" aria-label="Video de bautizo">
+            <div class="vid p3" role="img" aria-label="Video de bautizo">
               <i>&#9654;</i>
             </div>
             <div class="vt">Bautizo de Mateo</div>
             <div class="vs">Resumen de 2 minutos</div>
           </div>
           <div>
-            <div class="vid f4" role="img" aria-label="Video de sesión">
+            <div class="vid p4" role="img" aria-label="Video de sesión">
               <i>&#9654;</i>
             </div>
             <div class="vt">Sesión de Valeria</div>
@@ -228,33 +195,92 @@
       </div>
     </section>
 
+    <section id="servicios">
+      <div class="wrap">
+        <div class="sh">
+          <div>
+            <span class="k">Servicios</span>
+            <h2>Qué cubrimos <em>para ti</em></h2>
+          </div>
+          <p>
+            Elige tu tipo de evento. Si el tuyo no está en la lista, también lo
+            hacemos.
+          </p>
+        </div>
+        <div class="rows">
+          <div class="row">
+            <h3>Bodas</h3>
+            <p>
+              Preparativos, ceremonia, retratos de la pareja y la fiesta con tus
+              invitados.
+            </p>
+            <small>6 A 10 HORAS</small>
+          </div>
+          <div class="row">
+            <h3>Bautizos</h3>
+            <p>
+              La ceremonia, la convivencia y retratos del bebé y la familia.
+            </p>
+            <small>3 A 4 HORAS</small>
+          </div>
+          <div class="row">
+            <h3>Graduaciones</h3>
+            <p>
+              Sesión en la escuela o en exteriores, con toga y birrete, familia
+              y amigos.
+            </p>
+            <small>1 A 2 HORAS</small>
+          </div>
+          <div class="row">
+            <h3>Sesiones personales</h3>
+            <p>
+              Retratos para redes, trabajo, embarazo o cumpleaños, en el lugar
+              que elijas.
+            </p>
+            <small>1 HORA</small>
+          </div>
+          <div class="row">
+            <h3>Video de eventos</h3>
+            <p>
+              Un video con los mejores momentos de tu día, con edición
+              cinematográfica.
+            </p>
+            <small>2 A 5 MINUTOS</small>
+          </div>
+          <div class="row">
+            <h3>Otros eventos</h3>
+            <p>XV años, aniversarios, baby showers y eventos de empresa.</p>
+            <small>A TU MEDIDA</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="alt" id="proceso">
       <div class="wrap">
-        <div class="head">
-          <h2>Así de sencillo</h2>
-          <p>
-            Sin trámites complicados. Cuatro pasos desde tu primer mensaje hasta
-            tus fotos.
-          </p>
+        <div class="sh">
+          <div>
+            <span class="k">Proceso</span>
+            <h2>Así de <em>sencillo</em></h2>
+          </div>
+          <p>Cuatro pasos desde tu primer mensaje hasta recibir tus fotos.</p>
         </div>
         <ol class="steps">
           <li>
-            <b>Me escribes</b
-            ><span>Me cuentas la fecha, el lugar y el tipo de evento.</span>
+            <b>Nos escribes</b
+            ><span>Cuéntanos fecha, lugar y tipo de evento.</span>
           </li>
           <li>
             <b>Apartamos tu fecha</b
-            ><span
-              >Con un anticipo, tu fecha queda reservada solo para ti.</span
-            >
+            ><span>Con un anticipo, tu fecha queda reservada.</span>
           </li>
           <li>
-            <b>Hacemos la sesión</b
-            ><span>Yo me encargo de todo. Tú disfrutas tu evento.</span>
+            <b>Vivimos tu evento</b
+            ><span>Nosotros nos encargamos de todo. Tú disfrutas.</span>
           </li>
           <li>
             <b>Recibes tus fotos</b
-            ><span>Galería digital editada en un plazo de 7 a 15 días.</span>
+            ><span>Galería digital editada en 7 a 15 días.</span>
           </li>
         </ol>
       </div>
@@ -262,11 +288,13 @@
 
     <section id="paquetes">
       <div class="wrap">
-        <div class="head">
-          <h2>Paquetes</h2>
+        <div class="sh">
+          <div>
+            <span class="k">Paquetes</span>
+            <h2>Elige tu <em>historia</em></h2>
+          </div>
           <p>
-            Tres opciones claras. Todos incluyen edición profesional y galería
-            digital para descargar.
+            Todos incluyen edición profesional y galería digital para descargar.
           </p>
         </div>
         <div class="pk">
@@ -310,15 +338,14 @@
       </div>
     </section>
 
-    <section class="contact" id="contacto">
+    <section class="contact alt" id="contacto">
       <div class="wrap">
-        <div class="head">
-          <h2>Reserva tu fecha</h2>
-          <p>
-            Dime qué vas a celebrar y te respondo por WhatsApp con
-            disponibilidad y precio.
-          </p>
-        </div>
+        <span class="k">Contacto</span>
+        <h2>Reserva tu <em>fecha</em></h2>
+        <p>
+          Dinos qué vas a celebrar y te respondemos por WhatsApp con
+          disponibilidad y precio.
+        </p>
         <fieldset class="chips">
           <legend>¿Qué tipo de evento es?</legend>
           <label
@@ -360,13 +387,16 @@
 
     <footer>
       <div class="wrap">
-        Estudio Lumen · Fotografía y video de eventos · © 2026
+        <a class="brand" href="#inicio"
+          ><svg class="ico"><use href="#iso" /></svg
+          ><span class="wm">Aura Etérea<small>FILMS</small></span></a
+        >
+        <q>Hacemos eterno lo fugaz.</q>© 2026 Aura Etérea Films
       </div>
     </footer>
 
-    
     <script src="./js/javascrip.js">
-    
+     
     </script>
   </body>
 </html>
